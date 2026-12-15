@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clique e Retire Farma Connect</title>
+<meta name="claude:search" content="Loja online de clique e retire da Farma Connect com as ofertas de verão: protetores solares, repelentes, higiene, bebê, farmácia, vitaminas e lista de preços de medicamentos. O cliente adiciona produtos à sacola, escolhe uma das cinco lojas e envia o pedido pelo WhatsApp para retirar na loja. Visual de jornal de ofertas com foto de praia, título 3D amarelo e preços em vermelho.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FFF5CC;--sun:#FFE58A;--ind:#282977;--mag:#C80E76;--pur:#6B2D90;--red:#E3101B;--yel:#FFD21F;--ink:#1F1D4E;--mut:#5C5670;--card:#fff;--line:#EADFB8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:128px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0}
+img{max-width:100%}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:var(--ind);color:#fff;box-shadow:0 4px 14px rgba(20,10,60,.25)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.top img{height:38px;width:auto}
+.top .sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;border:0;cursor:pointer;font-weight:800}
+.storebtn{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.cartbtn{background:var(--yel);color:var(--ind)}
+.cartbtn b{background:var(--mag);color:#fff;border-radius:99px;min-width:24px;height:24px;display:inline-grid;place-items:center;font-size:13px;padding:0 6px}
+@media(max-width:560px){.storebtn span{display:none}.top img{height:32px}}
+</style>
+<header class="top">
+<div class="wrap">
+<img src="logo.png" alt="Farma Connect" width="420" height="160">
+<div class="sp"></div>
+<button class="pill storebtn" id="storeBtn" type="button" aria-label="Escolher loja de retirada"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span id="storeLbl">Escolher loja</span></button>
+<button class="pill cartbtn" id="cartBtn" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1.2 12.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Sacola <b id="cartCount">0</b></button>
+</div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;color:#fff;background:#6fb6d6 url(familia.jpg) 62% 38%/cover no-repeat;min-height:clamp(380px,56vh,540px);display:flex;align-items:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,41,119,.78) 0%,rgba(40,41,119,.45) 45%,rgba(40,41,119,0) 75%)}
+.hero .wrap{position:relative;width:100%;padding-block:48px 64px}
+.t3d{display:block;font:800 clamp(64px,13vw,128px)/.86 "Baloo 2",sans-serif;color:var(--yel);letter-spacing:-.01em;text-shadow:-4px 0 0 var(--mag),4px 0 0 var(--mag),0 -4px 0 var(--mag),0 4px 0 var(--mag),-4px -4px 0 var(--mag),4px -4px 0 var(--mag),-4px 4px 0 var(--mag),4px 4px 0 var(--mag),0 6px 0 var(--ind),0 8px 0 var(--ind),0 10px 0 var(--ind),0 16px 22px rgba(20,10,60,.4)}
+.rib{display:inline-block;margin:6px 0 0 clamp(30px,7vw,80px);background:var(--mag);color:#fff;border-radius:12px;padding:4px 18px 2px;font:800 clamp(24px,4vw,36px)/1.1 "Baloo 2",sans-serif;transform:rotate(-3deg);box-shadow:0 0 0 3px #fff,0 8px 16px rgba(20,10,60,.3)}
+.hero p.lead{max-width:30ch;font-size:clamp(17px,2.2vw,20px);font-weight:800;margin:22px 0 16px;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.steps li{background:rgba(255,255,255,.95);color:var(--ind);border-radius:99px;padding:6px 14px 6px 6px;font-weight:800;font-size:15px;display:flex;align-items:center;gap:8px}
+.steps li i{font-style:normal;background:var(--mag);color:#fff;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-family:"Baloo 2";font-size:16px}
+.cta{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:99px;background:var(--yel);color:var(--ind);font:800 20px "Baloo 2",sans-serif;text-decoration:none;box-shadow:0 6px 0 #d9a400}
+.burst{position:absolute;right:max(16px,5vw);top:28px;width:120px;height:120px;background:var(--yel);clip-path:polygon(50% 0%,61% 12%,75% 6%,78% 21%,93% 25%,88% 39%,100% 50%,88% 61%,93% 75%,78% 79%,75% 94%,61% 88%,50% 100%,39% 88%,25% 94%,22% 79%,7% 75%,12% 61%,0% 50%,12% 39%,7% 25%,22% 21%,25% 6%,39% 12%);display:grid;place-content:center;text-align:center;color:var(--ind);transform:rotate(-8deg);font-weight:900;font-size:13px;line-height:1}
+.burst b{display:block;font:800 40px/.95 "Baloo 2";color:var(--red)}
+.waves{position:absolute;left:0;bottom:-1px;width:100%;height:46px}
+</style>
+<section class="hero" aria-labelledby="ht">
+<div class="burst" aria-label="Descontos de até 25 por cento">ATÉ<b>25%</b>OFF</div>
+<div class="wrap">
+<h1 id="ht"><span class="t3d">VERÃO</span><span class="rib">de OFERTAS</span></h1>
+<p class="lead">Clique e retire: escolha as ofertas, reserve pelo celular e retire na loja Farma Connect mais perto de você.</p>
+<ol class="steps"><li><i>1</i>Escolha os produtos</li><li><i>2</i>Escolha a loja</li><li><i>3</i>Retire e pague na loja</li></ol>
+<a class="cta" href="#destaques">Ver ofertas</a>
+</div>
+<svg class="waves" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 C200 0 400 22 600 12 S1000 0 1200 10 V46 H0Z" fill="#FFC93C"/><path d="M0 18 C200 8 400 30 600 20 S1000 8 1200 18 V46 H0Z" fill="#FF8A2B"/><path d="M0 26 C200 16 400 38 600 28 S1000 16 1200 26 V46 H0Z" fill="#C80E76"/><path d="M0 34 C200 24 400 46 600 36 S1000 24 1200 34 V46 H0Z" fill="#FFF5CC"/></svg>
+</section>
+
+<style>
+.nav{position:sticky;top:64px;z-index:20;background:var(--bg);border-bottom:2px solid var(--line)}
+.nav .wrap{display:flex;gap:10px;align-items:center;padding-block:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:99px;background:#fff;color:var(--ind);font-weight:800;font-size:15px;text-decoration:none;border:2px solid var(--line)}
+.chips a.on{background:var(--ind);color:#fff;border-color:var(--ind)}
+.search{flex:0 1 260px;position:relative}
+.search input{width:100%;height:44px;border-radius:99px;border:2px solid var(--line);padding:0 14px 0 40px;font-size:16px;background:#fff;color:var(--ink)}
+.search svg{position:absolute;left:13px;top:12px}
+@media(max-width:700px){.nav .wrap{flex-wrap:wrap}.search{flex:1 1 100%;order:-1}}
+</style>
+<nav class="nav" aria-label="Seções">
+<div class="wrap">
+<div class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5C5670" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label class="sr" for="q">Buscar produto</label><input id="q" type="search" placeholder="Buscar produto" autocomplete="off"></div>
+<div class="chips" id="chips"></div>
+</div>
+</nav>
+
+<style>
+main{padding-bottom:110px}
+.sec{padding-block:34px 8px}
+.sec h2{font-size:clamp(30px,4.4vw,44px);color:var(--ind);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sec h2 small{font:800 15px Nunito,sans-serif;color:#fff;background:var(--mag);border-radius:99px;padding:4px 12px}
+.sec>.wrap>p.note{margin:6px 0 0;color:var(--mut);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:14px;margin-top:18px}
+@media(max-width:430px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.card{position:relative;background:var(--card);border-radius:20px;padding:12px 12px 14px;display:flex;flex-direction:column;box-shadow:0 6px 16px rgba(120,80,0,.12)}
+.card .ph{aspect-ratio:1/1;border-radius:14px;background:radial-gradient(circle at 50% 55%,#FFF4C9 0 55%,#fff 72%);display:grid;place-items:center;padding:10px}
+.card .ph img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 7px rgba(60,30,10,.22))}
+.star{position:absolute;top:6px;left:6px;width:56px;height:56px;background:var(--mag);clip-path:polygon(50% 0%,61% 12%,75% 6%,78% 21%,93% 25%,88% 39%,100% 50%,88% 61%,93% 75%,78% 79%,75% 94%,61% 88%,50% 100%,39% 88%,25% 94%,22% 79%,7% 75%,12% 61%,0% 50%,12% 39%,7% 25%,22% 21%,25% 6%,39% 12%);display:grid;place-items:center;color:#fff;font:800 16px "Baloo 2",sans-serif;transform:rotate(-10deg)}
+.card h3{font:800 15px/1.25 Nunito,sans-serif;margin:10px 0 4px}
+.de{font-size:14px;color:var(--mut);font-weight:700}
+.card .de{margin-top:auto}
+.por{font:800 32px/1 "Baloo 2",sans-serif;color:var(--red);margin:2px 0 10px}
+.por small{font-size:15px;margin-right:2px;vertical-align:12px}.por sup{font-size:17px;vertical-align:13px}
+.med{font-size:13px;color:var(--mut);margin:0 0 8px;line-height:1.35}
+.add{min-height:44px;border:0;border-radius:12px;background:var(--mag);color:#fff;font-weight:900;font-size:16px;cursor:pointer;width:100%}
+.add:hover{background:#a80b63}
+.qty{display:flex;align-items:center;justify-content:space-between;background:#F6EEF6;border-radius:12px;height:44px}
+.qty button{width:44px;height:44px;border:0;background:transparent;color:var(--mag);font:900 22px Nunito;cursor:pointer;border-radius:12px}
+.qty output{font-weight:900;font-size:17px;color:var(--ink)}
+.warn{margin:18px 0 0;padding:12px 16px;border-radius:14px;background:#fff;border:2px solid var(--mag);font-weight:800;color:var(--ink)}
+.warn b{color:var(--red)}
+</style>
+<main id="main">
+
+<style>
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 2px 10px}
+.hl{flex:0 0 min(86%,420px);scroll-snap-align:start;display:grid;grid-template-columns:42% minmax(0,1fr);gap:10px;align-items:center;background:#fff;border-radius:24px;padding:14px;border:3px solid var(--ind);box-shadow:0 10px 22px rgba(40,41,119,.18);position:relative}
+.hl .ph{aspect-ratio:1/1;border-radius:18px;background:radial-gradient(circle at 50% 55%,#FFE58A 0 50%,#FFF4C9 72%);display:grid;place-items:center;padding:8px}
+.hl .ph img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 8px rgba(60,30,10,.25))}
+.hl h3{font:900 16px/1.2 Nunito,sans-serif;margin:6px 0 2px}
+.hl .por{font-size:44px}
+.hl .tag{display:inline-block;background:var(--ind);color:#fff;border-radius:8px;padding:3px 9px;font-weight:900;font-size:13px}
+.railnav{display:flex;gap:8px;justify-content:flex-end}
+.railnav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--ind);background:#fff;color:var(--ind);font:900 20px Nunito;cursor:pointer}
+</style>
+<section class="sec" id="destaques" aria-labelledby="dt">
+<div class="wrap">
+<h2 id="dt">Destaques do verão <small>maiores descontos e mais vendidos</small></h2>
+<div class="rail" id="rail" tabindex="0" aria-label="Produtos em destaque"></div>
+<div class="railnav"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Próximo">›</button></div>
+</div>
+</section>
+
+<div id="cats"></div>
+
+<style>
+.list{margin-top:18px;background:#fff;border-radius:20px;padding:6px 16px;box-shadow:0 6px 16px rgba(120,80,0,.12);columns:2 340px;column-gap:28px}
+.li{break-inside:avoid;display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.li div{flex:1}
+.li b{display:block;font-weight:900;color:var(--ink)}
+.li span{font-size:14px;color:var(--mut)}
+.li .pr{font:800 22px "Baloo 2",sans-serif;color:var(--red);white-space:nowrap}
+.li .add,.li .qty{width:118px;flex:none}
+</style>
+<section class="sec" id="lista" aria-labelledby="lt">
+<div class="wrap">
+<h2 id="lt">Lista de preços de medicamentos</h2>
+<p class="note">Mesmo preço nas 5 lojas. Medicamentos com venda sob prescrição só são entregues com a apresentação da receita na retirada. Siga a orientação do seu médico e consulte o farmacêutico.</p>
+<div class="list" id="listEl"></div>
+</div>
+</section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:18px}
+.how div{background:var(--ind);color:#fff;border-radius:20px;padding:18px}
+.how b{display:block;font:800 24px "Baloo 2",sans-serif;color:var(--yel)}
+.stores{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:14px}
+.stores div{background:#fff;border-radius:16px;padding:12px 14px;border:2px solid var(--line)}
+.stores b{display:block;color:var(--ind);font-weight:900}
+.stores span{color:var(--mut);font-size:14px}
+</style>
+<section class="sec" id="como" aria-labelledby="ct">
+<div class="wrap">
+<h2 id="ct">Como funciona o clique e retire</h2>
+<div class="how">
+<div><b>Escolha</b>Adicione as ofertas à sacola, no celular ou no computador.</div>
+<div><b>Reserve</b>Escolha a loja e envie o pedido pelo WhatsApp da loja. Separamos tudo para você.</div>
+<div><b>Retire</b>Passe na loja, confira os produtos e pague na hora com Pix, cartão ou dinheiro.</div>
+</div>
+<div class="stores" id="storesEl"></div>
+</div>
+</section>
+</main>
+
+<style>
+footer{background:var(--ind);color:#E3E1F7;padding-block:28px 120px;font-size:14px}
+footer b{color:#fff}
+footer p{margin:0 0 8px;max-width:90ch}
+footer .w{color:var(--yel);font-weight:900}
+</style>
+<footer>
+<div class="wrap">
+<p class="w">SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO.</p>
+<p>Ofertas válidas de __/__ a __/__ ou enquanto durarem os estoques. Imagens meramente ilustrativas. Preços iguais nas 5 lojas. Reserva sujeita à confirmação da loja.</p>
+<p><b>Farma Connect</b> · Razão social: a preencher · CNPJ: a preencher · AFE/Anvisa: a preencher · Farmacêutico(a) responsável: a preencher, CRF-SP a preencher.</p>
+<p>@farma_connect</p>
+</div>
+</footer>
+
+<style>
+.bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:40;width:min(560px,calc(100% - 24px));display:none}
+.bar.show{display:block}
+.bar button{width:100%;min-height:58px;border:0;border-radius:18px;background:var(--mag);color:#fff;font:800 18px "Baloo 2",sans-serif;display:flex;align-items:center;justify-content:space-between;padding:0 20px;cursor:pointer;box-shadow:0 10px 26px rgba(107,45,144,.45)}
+dialog{border:0;padding:0;width:min(560px,100%);max-width:100%;max-height:100%;height:100%;margin:0 0 0 auto;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(20,10,60,.55)}
+@media(max-width:600px){dialog{height:auto;max-height:94%;margin:auto 0 0;width:100%;border-radius:22px 22px 0 0}}
+.dh{position:sticky;top:0;background:var(--ind);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;z-index:2}
+.dh h2{font-size:26px}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font:900 22px Nunito;cursor:pointer}
+.db{padding:16px}
+.db h3{font-size:22px;color:var(--ind);margin:18px 0 8px}
+.it{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:8px 10px;margin-bottom:8px}
+.it img{width:56px;height:56px;object-fit:contain}
+.it .nm{font-weight:800;font-size:14px;line-height:1.25}
+.it .pp{color:var(--red);font:800 17px "Baloo 2"}
+.it .qty{width:112px;height:40px}.it .qty button{width:38px;height:40px}
+.tot{background:#fff;border-radius:14px;padding:12px 14px;display:grid;gap:4px}
+.tot div{display:flex;justify-content:space-between}
+.tot .big{font:800 26px "Baloo 2";color:var(--red)}
+.tot .eco{color:#0E7A3E;font-weight:900}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer;min-height:52px}
+.opt input{width:20px;height:20px;accent-color:var(--mag)}
+.opt:has(input:checked){border-color:var(--mag);background:#FDEFF7}
+.opt.off{opacity:.55;cursor:not-allowed}
+.fld{display:grid;gap:4px;margin-bottom:10px}
+.fld label{font-weight:800}
+.fld input,.fld select{height:48px;border-radius:12px;border:2px solid var(--line);padding:0 12px;font-size:16px;background:#fff;color:var(--ink)}
+.err{color:var(--red);font-weight:800;min-height:1.4em;margin:6px 0}
+.go{width:100%;min-height:56px;border:0;border-radius:16px;background:var(--mag);color:#fff;font:800 20px "Baloo 2";cursor:pointer;margin-top:6px}
+.go.alt{background:#fff;color:var(--ind);border:2px solid var(--ind)}
+.go.wa{background:#1FA855;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.empty{background:#fff;border-radius:16px;padding:22px;text-align:center;font-weight:800;color:var(--mut)}
+.ok{background:#fff;border-radius:18px;padding:16px;border:3px solid var(--ind)}
+.ok .code{font:800 34px "Baloo 2";color:var(--mag)}
+pre.msg{white-space:pre-wrap;background:#fff;border-radius:12px;padding:12px;font:14px/1.4 Nunito;border:2px dashed var(--line);max-height:220px;overflow:auto}
+.small{font-size:14px;color:var(--mut)}
+</style>
+<div class="bar" id="bar"><button type="button" id="barBtn"><span id="barTxt">Ver sacola</span><span id="barTot"></span></button></div>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+<div class="dh"><h2 id="dlgT">Sua sacola</h2><button class="x" type="button" id="closeDlg" aria-label="Fechar">×</button></div>
+<div class="db" id="dlgBody"></div>
+</dialog>
+
+<script>
+{
+const DATA = {"prods":[{"id":"p1_02","n":"Kit protetor solar Sundown FPS50","c":"sol","de":79.49,"por":63.49,"d":20,"img":"p1_02.webp","x":1},{"id":"p1_01","n":"Kit protetor solar Nivea Sun FPS50 200ml","c":"sol","de":69.99,"por":60.99,"d":12,"img":"p1_01.webp","x":1},{"id":"p1_03","n":"Protetor solar Nivea Sun FPS50 200ml","c":"sol","de":64.49,"por":57.99,"d":10,"img":"p1_03.webp"},{"id":"p1_05","n":"Protetor facial Principia FPS60 40ml","c":"sol","de":49,"por":41.49,"d":15,"img":"p1_05.webp"},{"id":"p1_06","n":"Protetor L'Oréal Expertise antirrugas","c":"sol","de":55.49,"por":49.49,"d":10,"img":"p1_06.webp"},{"id":"p1_11","n":"Repelente XO Inseto spray 200ml","c":"sol","de":19.9,"por":16.49,"d":17,"img":"p1_11.webp"},{"id":"p1_10","n":"Repelente OFF! Kids loção 200ml","c":"sol","de":29.99,"por":26.49,"d":11,"img":"p1_10.webp"},{"id":"p1_12","n":"Repelente elétrico SBP 45 noites","c":"frescor","de":26.49,"por":20.99,"d":20,"img":"p1_12.webp"},{"id":"p1_15","n":"Desodorante Rexona aerosol 150ml","c":"frescor","de":18.5,"por":16.49,"d":10,"img":"p1_15.webp"},{"id":"p1_16","n":"Desodorante Dove aerosol 150ml","c":"frescor","de":21.99,"por":18.49,"d":15,"img":"p1_16.webp"},{"id":"p1_18","n":"Protetor labial Nivea 4,8g","c":"frescor","de":22.99,"por":20.49,"d":10,"img":"p1_18.webp"},{"id":"p1_20","n":"Energético Monster 473ml","c":"frescor","de":13.99,"por":11.49,"d":17,"img":"p1_20.webp"},{"id":"p2_09","n":"Sabonete Nivea 85g","c":"bebe","de":3.99,"por":2.99,"d":25,"img":"p2_09.webp","x":1},{"id":"p2_07","n":"Shampoo J&J Baby 400ml","c":"bebe","de":29.99,"por":23.99,"d":20,"img":"p2_07.webp","x":1},{"id":"p2_02","n":"Toalha umedecida Personalidade Baby c/100","c":"bebe","de":15.99,"por":13.99,"d":12,"img":"p2_02.webp"},{"id":"p2_04","n":"Fralda Babysec Galinha Pintadinha Mega","c":"bebe","de":36.99,"por":34.99,"d":5,"img":"p2_04.webp"},{"id":"p2_05","n":"Fralda Pom Pom Protek Jumbo","c":"bebe","de":25.99,"por":23.99,"d":7,"img":"p2_05.webp"},{"id":"p2_06","n":"Bepantol Baby 30g","c":"bebe","de":24.49,"por":20.99,"d":14,"img":"p2_06.webp"},{"id":"p2_08","n":"Sabonete Dove 90g","c":"bebe","de":5.49,"por":4.49,"d":18,"img":"p2_08.webp"},{"id":"p2_10","n":"Gel de limpeza Principia GL-01/GL-02 350g","c":"beleza","de":54,"por":47.99,"d":11,"img":"p2_10.webp"},{"id":"p2_12","n":"Sérum facial Principia NC-10 30ml","c":"beleza","de":63.99,"por":57.49,"d":10,"img":"p2_12.webp"},{"id":"p2_13","n":"Fixador de dentadura Fixodent 68g","c":"beleza","de":64.99,"por":58.49,"d":10,"img":"p2_13.webp"},{"id":"p2_14","n":"Absorvente Intimus Suave c/32","c":"beleza","de":17.99,"por":15.99,"d":11,"img":"p2_14.webp"},{"id":"p2_15","n":"Aparelho Prestobarba Ultragrip c/2","c":"beleza","de":7.99,"por":6.99,"d":12,"img":"p2_15.webp"},{"id":"p2_16","n":"Tintura Cor & Ton","c":"dia","de":15.9,"por":13.99,"d":12,"img":"p2_16.webp"},{"id":"p2_17","n":"Creme de tratamento Skala 1kg","c":"dia","de":12.99,"por":11.49,"d":11,"img":"p2_17.webp"},{"id":"p2_19","n":"Cotonetes J&J c/75","c":"dia","de":7.49,"por":6.49,"d":13,"img":"p2_19.webp"},{"id":"p2_20","n":"Creme Nivea lata 56g","c":"dia","de":25.99,"por":22.99,"d":11,"img":"p2_20.webp"},{"id":"p3_09","n":"Good Vit A-Z c/60 (mulher, homem ou sênior)","c":"vitaminas","de":49.99,"por":40.99,"d":18,"img":"p3_09.webp","x":1},{"id":"p3_10","n":"Polivitamínico Lavitan A-Z c/60","c":"vitaminas","de":29.9,"por":23.49,"d":21,"img":"p3_10.webp","x":1},{"id":"p3_01","n":"Dipirona 500mg c/10","c":"farmacia","de":4,"por":3.49,"d":12,"img":"p3_01.webp","med":"Dipirona monoidratada. Analgésico e antitérmico."},{"id":"p3_02","n":"Dorflex c/10","c":"farmacia","de":7.49,"por":6.99,"d":6,"img":"p3_02.webp","med":"Dipirona monoidratada, citrato de orfenadrina e cafeína. Relaxante muscular e analgésico."},{"id":"p3_03","n":"Neosaldina c/10","c":"farmacia","de":16.91,"por":14.99,"d":11,"img":"p3_03.webp","med":"Dipirona monoidratada, mucato de isometepteno e cafeína. Dor de cabeça."},{"id":"p3_04","n":"Sal de fruta Eno c/2","c":"farmacia","de":4.49,"por":3.99,"d":11,"img":"p3_04.webp","med":"Bicarbonato de sódio, carbonato de sódio e ácido cítrico. Azia e má digestão."},{"id":"p3_05","n":"Simeticona 125mg c/10","c":"farmacia","de":7.99,"por":6.99,"d":12,"img":"p3_05.webp","med":"Simeticona. Alívio de gases."},{"id":"p3_06","n":"Loratamed 10mg c/12 (loratadina)","c":"farmacia","de":8.9,"por":7.99,"d":10,"img":"p3_06.webp","med":"Loratadina. Antialérgico."},{"id":"p3_07","n":"Soro fisiológico 500ml","c":"farmacia","de":7.99,"por":6.99,"d":12,"img":"p3_07.webp","med":"Cloreto de sódio 0,9%."},{"id":"p3_08","n":"Vitamina C Aceviton efervescente c/10","c":"vitaminas","de":9.99,"por":8.99,"d":10,"img":"p3_08.webp"},{"id":"p3_11","n":"Polivitamínico Lavitan 50+ c/60","c":"vitaminas","de":34.9,"por":28.99,"d":16,"img":"p3_11.webp"},{"id":"p3_12","n":"Lavitan cabelos e unhas c/60","c":"vitaminas","de":29.99,"por":27.49,"d":8,"img":"p3_12.webp"},{"id":"p3_16","n":"Magnésio Mag5 Good Vit c/60","c":"suplementos","de":72.99,"por":65.49,"d":10,"img":"p3_16.webp"},{"id":"p3_18","n":"Ômega 3 Catarinense 120 cáps.","c":"suplementos","de":64.99,"por":58.49,"d":10,"img":"p3_18.webp"},{"id":"p3_19","n":"Creatina Hardcore 300g","c":"suplementos","de":84.9,"por":67.99,"d":19,"img":"p3_19.webp"},{"id":"p3_20","n":"Barra de proteína Crisp 45g","c":"suplementos","de":9.99,"por":8.99,"d":10,"img":"p3_20.webp"}],"lista":[{"id":"p4_01","n":"Losartana potássica 50mg c/30 comp.","nc":"","por":4.49,"c":"lista"},{"id":"p4_02","n":"Cloridrato de metformina 500mg c/30 comp.","nc":"Glifage XR","por":9.49,"c":"lista"},{"id":"p4_03","n":"Cloridrato de metformina 850mg c/30 comp.","nc":"","por":4.99,"c":"lista"},{"id":"p4_04","n":"Maleato de enalapril 20mg c/30 comp.","nc":"","por":7.99,"c":"lista"},{"id":"p4_05","n":"Besilato de anlodipino 5mg c/30 comp.","nc":"","por":5.99,"c":"lista"},{"id":"p4_06","n":"Atenolol 25mg c/30 comp.","nc":"","por":2.99,"c":"lista"},{"id":"p4_07","n":"Hidroclorotiazida 25mg c/30 comp.","nc":"","por":3.49,"c":"lista"},{"id":"p4_08","n":"Sinvastatina 20mg c/30 comp.","nc":"","por":6.49,"c":"lista"},{"id":"p4_09","n":"Levotiroxina sódica 50mcg c/30 comp.","nc":"","por":10.49,"c":"lista"},{"id":"p4_10","n":"Omeprazol 20mg c/56 cáps.","nc":"","por":12.49,"c":"lista"},{"id":"p4_11","n":"Paracetamol 750mg c/10 comp.","nc":"","por":3.99,"c":"lista"},{"id":"p4_12","n":"Ibuprofeno 600mg c/20 comp.","nc":"","por":13.99,"c":"lista"},{"id":"p4_13","n":"Nimesulida 100mg c/12 comp.","nc":"","por":5.99,"c":"lista"},{"id":"p4_14","n":"Prednisona 20mg c/10 comp.","nc":"","por":13.49,"c":"lista"},{"id":"p4_15","n":"Dexametasona 4mg c/10 comp.","nc":"","por":8.99,"c":"lista"},{"id":"p4_16","n":"Cloridrato de ciclobenzaprina 10mg c/30 comp.","nc":"","por":15.99,"c":"lista"},{"id":"p4_17","n":"Loratadina 1mg/ml xarope 100ml","nc":"","por":12.49,"c":"lista"},{"id":"p4_18","n":"Fluconazol 150mg c/2 cáps.","nc":"","por":6.99,"c":"lista"},{"id":"p4_19","n":"Levonorgestrel + etinilestradiol c/21 comp.","nc":"Ciclo 21","por":8.99,"c":"lista"},{"id":"p4_20","n":"Tadalafila 20mg c/4 comp.","nc":"","por":13.49,"c":"lista"},{"id":"p4_22","n":"Atorvastatina cálcica 40mg c/30 comp.","nc":"","por":35.99,"c":"lista"},{"id":"p4_25","n":"Maleato de enalapril 10mg c/30 comp.","nc":"","por":7.49,"c":"lista"},{"id":"p4_26","n":"Carvedilol 12,5mg c/30 comp.","nc":"","por":17.99,"c":"lista"},{"id":"p4_28","n":"Pantoprazol 40mg c/28 comp.","nc":"","por":25.99,"c":"lista"},{"id":"p4_29","n":"Citrato de sildenafila 50mg c/4 comp.","nc":"","por":8.49,"c":"lista"},{"id":"p4_30","n":"Cloridrato de nafazolina sol. nasal 30ml","nc":"Neosoro","por":6.49,"c":"lista"},{"id":"p4_31","n":"Cloridrato de oximetazolina sol. nasal 30ml","nc":"Naridrin 12h","por":13.99,"c":"lista"},{"id":"p4_32","n":"Sulfato de salbutamol spray 100mcg 200 doses","nc":"Aerodini","por":19.49,"c":"lista"}]}
+;
+// Configure aqui o WhatsApp de cada loja (somente números, com DDD). Ex.: '11999990000'
+const STORES = [
+  {id:'vd', n:'Vila Dirce', c:'Carapicuíba', wa:''},
+  {id:'ce', n:'Centro', c:'Carapicuíba', wa:''},
+  {id:'p18', n:'Praça 18', c:'Itapevi', wa:''},
+  {id:'es', n:'Estação', c:'Itapevi', wa:''},
+  {id:'cr', n:'Capão Redondo', c:'São Paulo', wa:''}
+];
+const CATS = [
+  ['sol','Proteção solar e repelentes'],['frescor','Frescor e cuidados'],['bebe','Bebê e banho'],['beleza','Beleza e higiene'],
+  ['dia','Cuidados do dia a dia'],['farmacia','Farmácia'],['vitaminas','Vitaminas'],['suplementos','Suplementos']
+];
+const ALL = [...DATA.prods, ...DATA.lista];
+const BY = Object.fromEntries(ALL.map(p => [p.id, p]));
+const brl = v => v.toLocaleString('pt-BR', {style:'currency', currency:'BRL'});
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = s => document.querySelector(s);
+let cart = {}, store = '', lastOrder = null;
+try { cart = JSON.parse(localStorage.getItem('fc-verao-cart') || '{}') || {}; store = localStorage.getItem('fc-verao-loja') || ''; } catch (e) {}
+for (const k of Object.keys(cart)) if (!BY[k] || !(cart[k] > 0)) delete cart[k];
+const save = () => { try { localStorage.setItem('fc-verao-cart', JSON.stringify(cart)); localStorage.setItem('fc-verao-loja', store); } catch (e) {} };
+
+const price = v => { const [a, b] = v.toFixed(2).split('.'); return `<small>R$</small>${a}<sup>,${b}</sup>`; };
+const ctl = id => cart[id]
+  ? `<div class="qty" data-id="${id}"><button type="button" data-a="-" aria-label="Diminuir">−</button><output aria-live="polite">${cart[id]}</output><button type="button" data-a="+" aria-label="Aumentar">+</button></div>`
+  : `<button class="add" type="button" data-id="${id}" data-a="+">${BY[id].c === 'lista' ? 'Reservar' : 'Adicionar'}</button>`;
+const card = p => `<article class="card" data-s="${esc((p.n + ' ' + (p.med || '')).toLowerCase())}">
+  <div class="ph"><img src="${p.img}" alt="${esc(p.n)}" loading="lazy" width="360" height="360"></div>
+  ${p.d >= 5 ? `<span class="star" aria-label="${p.d} por cento de desconto">-${p.d}%</span>` : ''}
+  <h3>${esc(p.n)}</h3>
+  ${p.med ? `<p class="med">${esc(p.med)} Reg. MS: a preencher.</p>` : ''}
+  <div class="de">de <s>${brl(p.de)}</s> por</div>
+  <div class="por">${price(p.por)}</div>
+  <div class="ctl" data-c="${p.id}">${ctl(p.id)}</div></article>`;
+
+$('#rail').innerHTML = DATA.prods.filter(p => p.x).map(p => `<article class="hl">
+  <div class="ph"><img src="${p.img}" alt="${esc(p.n)}" width="360" height="360"></div>
+  <div><span class="tag">-${p.d}%</span><h3>${esc(p.n)}</h3><div class="de">de <s>${brl(p.de)}</s> por</div><div class="por">${price(p.por)}</div><div class="ctl" data-c="${p.id}">${ctl(p.id)}</div></div>
+  </article>`).join('');
+
+$('#cats').innerHTML = CATS.map(([c, t]) => {
+  const ps = DATA.prods.filter(p => p.c === c && !p.x).concat(DATA.prods.filter(p => p.c === c && p.x));
+  return `<section class="sec catsec" id="${c}" aria-labelledby="h-${c}"><div class="wrap"><h2 id="h-${c}">${t}</h2>
+    <div class="grid">${ps.map(card).join('')}</div>
+    ${c === 'farmacia' ? '<p class="warn">Medicamentos isentos de prescrição. <b>Se persistirem os sintomas, o médico deverá ser consultado.</b> Leia a bula. Consulte o farmacêutico.</p>' : ''}
+    ${['vitaminas','suplementos'].includes(c) ? '<p class="note small" style="margin-top:12px">Suplementos alimentares não substituem uma alimentação equilibrada e hábitos de vida saudáveis.</p>' : ''}
+  </div></section>`;
+}).join('');
+
+$('#listEl').innerHTML = DATA.lista.map(p => `<div class="li" data-s="${esc(p.n.toLowerCase() + ' ' + (p.nc || '').toLowerCase())}"><div><b>${esc(p.n)}</b><span>${p.nc ? esc(p.nc) + ' · ' : ''}Reg. MS: a preencher</span></div><span class="pr">${brl(p.por)}</span><div class="ctl" data-c="${p.id}">${ctl(p.id)}</div></div>`).join('');
+
+$('#storesEl').innerHTML = STORES.map(s => `<div><b>${esc(s.n)}</b><span>${esc(s.c)} · WhatsApp ${s.wa ? esc(s.wa) : 'a preencher'}</span></div>`).join('');
+
+const chipList = [['destaques','Destaques'], ...CATS, ['lista','Lista de preços']];
+$('#chips').innerHTML = chipList.map(([c, t]) => `<a href="#${c}" data-c="${c}">${t}</a>`).join('');
+
+const totals = () => {
+  let n = 0, t = 0, e = 0;
+  for (const [id, q] of Object.entries(cart)) { const p = BY[id]; n += q; t += p.por * q; if (p.de) e += (p.de - p.por) * q; }
+  return {n, t, e};
+};
+const refresh = () => {
+  for (const el of document.querySelectorAll('.ctl')) el.innerHTML = ctl(el.dataset.c);
+  const {n, t} = totals();
+  $('#cartCount').textContent = n;
+  $('#bar').classList.toggle('show', n > 0);
+  $('#barTxt').textContent = `Ver sacola · ${n} ${n === 1 ? 'item' : 'itens'}`;
+  $('#barTot').textContent = brl(t);
+  const s = STORES.find(x => x.id === store);
+  $('#storeLbl').textContent = s ? `Retirar em ${s.n}` : 'Escolher loja';
+  save();
+  if ($('#dlg').open && !lastOrder) renderCart();
+};
+const change = (id, d) => { cart[id] = (cart[id] || 0) + d; if (cart[id] <= 0) delete cart[id]; refresh(); };
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('button[data-a]'); if (!b) return;
+  const id = b.dataset.id || b.closest('[data-id]')?.dataset.id; if (!id) return;
+  change(id, b.dataset.a === '+' ? 1 : -1);
+});
+
+$('#q').addEventListener('input', ev => {
+  const q = ev.target.value.trim().toLowerCase();
+  for (const el of document.querySelectorAll('[data-s]')) el.style.display = !q || el.dataset.s.includes(q) ? '' : 'none';
+  for (const sec of document.querySelectorAll('.catsec')) sec.style.display = [...sec.querySelectorAll('.card')].some(c => c.style.display !== 'none') ? '' : 'none';
+  $('#destaques').style.display = q ? 'none' : '';
+});
+
+const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) for (const a of document.querySelectorAll('#chips a')) a.classList.toggle('on', a.dataset.c === e.target.id); }, {rootMargin: '-140px 0px -60% 0px'});
+for (const c of chipList) { const el = document.getElementById(c[0]); if (el) io.observe(el); }
+const rail = $('#rail');
+$('#prev').addEventListener('click', () => rail.scrollBy({left: -rail.clientWidth * .8, behavior: 'smooth'}));
+$('#next').addEventListener('click', () => rail.scrollBy({left: rail.clientWidth * .8, behavior: 'smooth'}));
+rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') $('#next').click(); if (e.key === 'ArrowLeft') $('#prev').click(); });
+
+const dlg = $('#dlg');
+const open = () => { lastOrder = null; renderCart(); if (!dlg.open) dlg.showModal(); };
+$('#cartBtn').addEventListener('click', open);
+$('#barBtn').addEventListener('click', open);
+$('#storeBtn').addEventListener('click', () => { open(); setTimeout(() => document.getElementById('lojas')?.scrollIntoView({block: 'start'}), 50); });
+$('#closeDlg').addEventListener('click', () => dlg.close());
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+let form = {nome: '', fone: '', quando: 'Hoje', pag: 'retirada'};
+function renderCart() {
+  $('#dlgT').textContent = 'Sua sacola';
+  const ids = Object.keys(cart);
+  if (!ids.length) { $('#dlgBody').innerHTML = '<div class="empty">Sua sacola está vazia. Escolha as ofertas e toque em Adicionar.</div><button class="go alt" type="button" id="keep">Ver ofertas</button>'; $('#keep').onclick = () => dlg.close(); return; }
+  const {t, e} = totals();
+  const hasRx = ids.some(id => BY[id].c === 'lista');
+  $('#dlgBody').innerHTML = `
+  ${ids.map(id => { const p = BY[id]; return `<div class="it">${p.img ? `<img src="${p.img}" alt="">` : '<span></span>'}<div><div class="nm">${esc(p.n)}</div><div class="pp">${brl(p.por * cart[id])}</div></div><div class="qty" data-id="${id}"><button type="button" data-a="-" aria-label="Diminuir">−</button><output>${cart[id]}</output><button type="button" data-a="+" aria-label="Aumentar">+</button></div></div>`; }).join('')}
+  <div class="tot"><div><span>Total</span><span class="big">${brl(t)}</span></div>${e > 0.005 ? `<div class="eco"><span>Você economiza</span><span>${brl(e)}</span></div>` : ''}</div>
+  <h3 id="lojas">Onde você vai retirar?</h3>
+  <div class="opts">${STORES.map(s => `<label class="opt"><input type="radio" name="loja" value="${s.id}" ${store === s.id ? 'checked' : ''}><span><b>${esc(s.n)}</b> · ${esc(s.c)}</span></label>`).join('')}</div>
+  <h3>Seus dados</h3>
+  <div class="fld"><label for="nome">Nome</label><input id="nome" autocomplete="name" value="${esc(form.nome)}"></div>
+  <div class="fld"><label for="fone">WhatsApp com DDD</label><input id="fone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" value="${esc(form.fone)}"></div>
+  <div class="fld"><label for="quando">Quando vai retirar?</label><select id="quando">${['Hoje', 'Amanhã', 'Outro dia (combinar pelo WhatsApp)'].map(o => `<option ${form.quando === o ? 'selected' : ''}>${o}</option>`).join('')}</select></div>
+  <h3>Pagamento</h3>
+  <div class="opts">
+  <label class="opt"><input type="radio" name="pag" value="retirada" checked><span><b>Pagar na retirada</b> · Pix, cartão ou dinheiro</span></label>
+  <label class="opt off"><input type="radio" name="pag" value="online" disabled><span><b>Pagar online</b> · em breve</span></label>
+  </div>
+  ${hasRx ? '<p class="small" style="margin-top:10px">Sua sacola tem itens da lista de medicamentos. Os de venda sob prescrição só são entregues com a apresentação da receita.</p>' : ''}
+  <p class="err" id="err" role="alert"></p>
+  <button class="go" type="button" id="finish">Confirmar reserva</button>
+  <p class="small">A loja confirma a disponibilidade pelo WhatsApp antes da retirada.</p>`;
+  for (const r of document.querySelectorAll('input[name=loja]')) r.addEventListener('change', ev => { store = ev.target.value; refresh(); });
+  $('#nome').addEventListener('input', ev => form.nome = ev.target.value);
+  $('#fone').addEventListener('input', ev => form.fone = ev.target.value);
+  $('#quando').addEventListener('change', ev => form.quando = ev.target.value);
+  $('#finish').addEventListener('click', finish);
+}
+function finish() {
+  const digits = form.fone.replace(/\D/g, '');
+  const s = STORES.find(x => x.id === store);
+  const err = !s ? 'Escolha a loja onde você vai retirar.' : form.nome.trim().length < 2 ? 'Digite seu nome.' : digits.length < 10 ? 'Digite seu WhatsApp com DDD.' : '';
+  $('#err').textContent = err; if (err) return;
+  const code = 'FC-' + String(Date.now()).slice(-5);
+  const {t, e} = totals();
+  const lines = Object.entries(cart).map(([id, q]) => `${q}x ${BY[id].n} — ${brl(BY[id].por * q)}`);
+  const msg = `Olá! Quero reservar pelo Clique e Retire da Farma Connect.\nPedido ${code}\nLoja: ${s.n} (${s.c})\nRetirada: ${form.quando}\nNome: ${form.nome.trim()}\nWhatsApp: ${form.fone.trim()}\n\nItens:\n${lines.join('\n')}\n\nTotal: ${brl(t)}${e > 0.005 ? ` (economia de ${brl(e)})` : ''}\nPagamento na retirada.`;
+  lastOrder = {code, msg, s};
+  const wa = s.wa ? `https://wa.me/55${s.wa.replace(/\D/g, '')}?text=${encodeURIComponent(msg)}` : '';
+  $('#dlgT').textContent = 'Reserva pronta';
+  $('#dlgBody').innerHTML = `<div class="ok"><div class="small">Código do pedido</div><div class="code">${code}</div>
+    <p style="margin:6px 0 12px;font-weight:800">Falta só enviar para a loja ${esc(s.n)}. Ela confirma pelo WhatsApp e separa seus produtos.</p>
+    ${wa ? `<a class="go wa" href="${wa}" target="_blank" rel="noopener">Enviar pedido pelo WhatsApp</a>` : `<p class="err">O WhatsApp desta loja ainda não foi configurado. Copie o pedido e envie para a loja.</p>`}
+    <button class="go alt" type="button" id="copy">Copiar pedido</button>
+    <p class="small" id="copied" aria-live="polite"></p></div>
+    <h3>Resumo</h3><pre class="msg">${esc(msg)}</pre>
+    <button class="go alt" type="button" id="again">Fazer outro pedido</button>`;
+  $('#copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(msg); $('#copied').textContent = 'Pedido copiado.'; } catch (err) { $('#copied').textContent = 'Não foi possível copiar. Selecione o texto do resumo.'; } });
+  $('#again').addEventListener('click', () => { cart = {}; lastOrder = null; refresh(); dlg.close(); });
+}
+refresh();
+}
+</script>
+</body>
+</html>
